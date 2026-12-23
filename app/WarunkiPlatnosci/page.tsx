@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Section from '@/components/shared/Section'
 import { snap } from '@/app/fonts'
+import data from '@/constants/data.json'
 
 import type { Metadata } from 'next'
 export const metadata: Metadata = {
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
 const WarunkiPlatnosci = () => (
 	<Section className='container mx-auto !items-start leading-relaxed max-w-[48rem]'>
 		<h1 className={`${snap.className} w-full text-[2rem] text-primary text-center`}>Warunki Platnosci</h1>
+		<p className='font-bold'>{data.donationsPaused.title}. {data.donationsPaused.description}</p>
 		<h2>Fundacja Obok Ciebie, korzysta z następującego pośrednika płatności:</h2>
 		<h3>
 			<Link className='text-[1.5rem] underline' href='https://stripe.com'>Stripe.com</Link>

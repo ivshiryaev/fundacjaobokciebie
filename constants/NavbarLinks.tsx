@@ -1,6 +1,6 @@
 import { PiFoldersLight } from "react-icons/pi"
 import { HiOutlineClipboardDocumentList } from "react-icons/hi2"
-import { HiOutlineDocumentPlus } from "react-icons/hi2"
+import { PiHandCoinsLight } from "react-icons/pi"
 import { PiPersonSimpleThrowThin } from "react-icons/pi"
 import { TbMessageCircle2 } from "react-icons/tb"
 
@@ -11,9 +11,9 @@ const NavbarLinks = [
 		icon:<PiFoldersLight/>,
 	},
 	{
-		"title":"Nowa zbiorka",
-		"href":"/NowaZbiorka",
-		icon: <HiOutlineDocumentPlus/>
+		"title":"Wpłaty",
+		"href":"/Wplaty",
+		icon: <PiHandCoinsLight/>
 	},
 	{
 		"title":"Wolontariat",

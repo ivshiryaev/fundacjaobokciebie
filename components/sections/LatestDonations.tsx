@@ -1,5 +1,8 @@
 // @ts-nocheck
 
+import Link from 'next/link'
+
+import Button from '@/components/button/Button'
 import Section from '@/components/shared/Section'
 import { snap } from '@/app/fonts'
 import Donation from '@/components/shared/Donation'
@@ -57,6 +60,11 @@ async function LatestDonations() {
 					</Slide>
 				))}
 			</div>
+			<Link href='/Wplaty'>
+				<Button>
+					{constants.donations.button}
+				</Button>
+			</Link>
 		</Section>
 	)
 }

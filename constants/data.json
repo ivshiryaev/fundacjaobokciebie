@@ -27,10 +27,6 @@
 		"mainText":"Obok Ciebie",
 		"buttons":[
 			{
-				"text":"Wesprzyj",
-				"href":"test"
-			},
-			{
 				"text":"O nas",
 				"appearance":"outline"
 			}
@@ -40,8 +36,15 @@
 		"title":"O nas",
 		"description":"Głównymi celami działalności naszej fundacji:\n\n-Organizacja pomocy społecznej\n-Pomoc rodzinom i osobom w trudnej sytuacji życiowej\n-Działalność na rzecz rodziny, rodzicielstwa oraz ochrony praw dziecka\n-Działalność na rzecz osób niepełnosprawnych\n-Działalność na rzecz osób w wieku emerytalnym\n-Ochrona i promocja zdrowego trybu życia\n\nI pamiętaj iż zawsze jesteśmy obok ciebie żeby pomóc :)"
 	},
+	"donationsPaused":{
+		"title":"Chwilowo nie przyjmujemy wpłat online",
+		"description":"Działalność fundacji jest obecnie wstrzymana. Dziękujemy wszystkim darczyńcom za wsparcie!",
+		"zbiorka":"Zbiórka nie przyjmuje obecnie wpłat"
+	},
 	"donations":{
-		"title":"Ostatnie wpłaty"
+		"title":"Ostatnie wpłaty",
+		"button":"Pokaż więcej",
+		"pageTitle":"Wszystkie wpłaty"
 	},
 	"zbiorki":{
 		"title":"Zbiórki"

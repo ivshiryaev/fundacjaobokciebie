@@ -25,6 +25,29 @@ export async function getDonations(limit: number = 9){
 	return ''
 }
 
+//Used on the /Wplaty page to show all the donations, page by page
+export async function getDonationsPage(page: number = 1, perPage: number = 24){
+	try{
+		await connectToDB()
+
+		const total = await Donation.countDocuments()
+		const totalPages = Math.max(1, Math.ceil(total / perPage))
+		const currentPage = Math.min(Math.max(1, page), totalPages)
+
+		//_id keeps the order stable when createdAt is the same
+		const donations = await Donation.find()
+			.select('name comment amount createdAt')
+			.sort({createdAt: 'desc', _id: 'desc'})
+			.skip((currentPage - 1) * perPage)
+			.limit(perPage)
+
+		return JSON.stringify({ donations, currentPage, totalPages })
+	} catch(error) {
+		console.error((error as Error).message)
+	}
+	return ''
+}
+
 //Used in the webhook when the donation is received
 export async function createDonation(
 	{

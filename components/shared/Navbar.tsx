@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from 'react'
 import { AiOutlineMenu, AiOutlineHome, AiOutlineClose } from "react-icons/ai"
-import { BiDonateHeart } from 'react-icons/bi'
 import { BsInstagram, BsFacebook } from "react-icons/bs"
 
 import { AnimatePresence } from 'framer-motion'
@@ -180,22 +179,6 @@ function Navbar() {
 								>
 									<BsFacebook/>
 								</Link>
-								{/*Donate button*/}
-								<Link
-									onClick={handleLinkClick}
-									href='https://donate.stripe.com/7sIaGTdxV6XM02A000'
-									target='_blank'
-									className={`
-										flex
-										justify-center items-center
-										text-primary text-[1.5rem]
-										shadow-md
-										rounded-full
-										w-[56px] h-[56px]
-									`}
-								>
-									<BiDonateHeart/>
-								</Link>
 							</div>
 
 							<div className='flex flex-col justify-center items-center'>
@@ -304,26 +287,8 @@ function Navbar() {
 						</ul>
 					</nav>
 
-					{/*Donate button*/}
-					<Link
-						href='https://donate.stripe.com/7sIaGTdxV6XM02A000'
-						className={`
-							hidden lg:flex
-							w-[56px] h-[56px]
-							lg:w-[36px] lg:h-[36px]
-							lg:flex justify-center items-center
-							text-white
-							outline outline-1 outline-primary
-							rounded-full
-							bg-primary
-							hover:outline hover:outline-1
-							hover:text-primary
-							hover:bg-white
-							transition
-						`}
-					>
-						<BiDonateHeart size={20}/>
-					</Link>
+					{/*Spacer, same width as the logo, keeps the links centered*/}
+					<div className='w-[36px]' aria-hidden/>
 				</motion.div>
 			</div>
 

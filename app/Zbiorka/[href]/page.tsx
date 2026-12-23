@@ -1,6 +1,5 @@
 import Link from 'next/link'
 
-import Button from '@/components/button/Button'
 import Image from 'next/image'
 import DonationList from '@/components/shared/DonationList'
 import IconBaloon from '@/components/shared/IconBaloon'
@@ -11,6 +10,7 @@ import { BsPerson, BsFilePerson } from 'react-icons/bs'
 import { HiOutlineLocationMarker } from 'react-icons/hi'
 import { GiStethoscope } from 'react-icons/gi'
 
+import constants from '@/constants/data.json'
 import { centsToValue } from '@/lib/utils'
 import { countPercentage } from '@/lib/utils'
 
@@ -113,11 +113,9 @@ async function Zbiorka({ params } : { params: { href: string }}) {
 						</div>
 						{!data.isFinished &&
 							<>
-								<Link className='w-full' href={data.paymentLinkUrl || ''}>
-									<Button className='w-full text-[1.5rem]'>
-										Wspieram
-									</Button>
-								</Link>
+								<p className='w-full rounded-[2rem] bg-myGray p-[1rem] text-center font-bold'>
+									{constants.donationsPaused.zbiorka}
+								</p>
 								<div className='flex justify-center items-center'>
 									<p className='text-myGray2 text-[0.875rem]'>Wpłat: {data.donations.length}</p>
 								</div>
@@ -292,11 +290,9 @@ async function Zbiorka({ params } : { params: { href: string }}) {
 							</div>
 							:
 							<>
-								<Link className='w-full' href={data.paymentLinkUrl || ''}>
-									<Button className='text-[1.25rem] w-full'>
-										Wspieram
-									</Button>
-								</Link>
+								<p className='w-full rounded-[2rem] bg-myGray p-[1rem] text-center font-bold'>
+									{constants.donationsPaused.zbiorka}
+								</p>
 								<div className='flex justify-center items-center'>
 									<h5 className='text-myGray2 text-[0.875rem]'>Wpłat: {data.donations.length}</h5>
 								</div>
